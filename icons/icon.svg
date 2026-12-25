@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop offset="0" stop-color="#4fd6c8"/><stop offset=".5" stop-color="#1b9a94"/><stop offset="1" stop-color="#0b5058"/></linearGradient>
+<linearGradient id="iv" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1dfb8"/></linearGradient>
+<radialGradient id="red" cx=".35" cy=".28" r=".8"><stop offset="0" stop-color="#ffb49f"/><stop offset=".3" stop-color="#f4583d"/><stop offset="1" stop-color="#a3200f"/></radialGradient>
+<linearGradient id="st"><stop offset="0" stop-color="#6d8084"/><stop offset=".35" stop-color="#ffffff"/><stop offset="1" stop-color="#5d7074"/></linearGradient>
+<radialGradient id="pp" cx=".5" cy=".35" r=".65"><stop offset="0" stop-color="#071215"/><stop offset="1" stop-color="#2b444a"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<g opacity=".95" transform="translate(512 650)"><path d="M-430 0A430 430 0 01-348-253L0 0z" fill="#ffc933"/><path d="M-348-253A430 430 0 01-133-409L0 0z" fill="#f0634a"/><path d="M-133-409A430 430 0 01133-409L0 0z" fill="#fff2cf"/><path d="M133-409A430 430 0 01348-253L0 0z" fill="#f0634a"/><path d="M348-253A430 430 0 01430 0L0 0z" fill="#ffc933"/><path d="M0 0L-348-253M0 0L-133-409M0 0L133-409M0 0L348-253" stroke="#127a77" stroke-width="16"/></g>
+<ellipse cx="520" cy="872" rx="390" ry="46" fill="#04252a" opacity=".45"/>
+<rect x="142" y="600" width="740" height="272" rx="62" fill="#9c7638"/><rect x="142" y="580" width="740" height="262" rx="62" fill="#d8bb80"/><rect x="142" y="540" width="740" height="270" rx="62" fill="url(#iv)"/>
+<g fill="url(#pp)"><circle cx="226" cy="612" r="31"/><circle cx="352" cy="612" r="31"/><circle cx="289" cy="675" r="31"/><circle cx="226" cy="738" r="31"/><circle cx="352" cy="738" r="31"/><circle cx="672" cy="612" r="31"/><circle cx="798" cy="612" r="31"/><circle cx="672" cy="675" r="31"/><circle cx="798" cy="675" r="31"/><circle cx="672" cy="738" r="31"/><circle cx="798" cy="738" r="31"/></g>
+<ellipse cx="512" cy="686" rx="104" ry="56" fill="#0c2226"/><ellipse cx="512" cy="672" rx="104" ry="56" fill="#29474d"/><ellipse cx="512" cy="666" rx="62" ry="30" fill="#071518"/>
+<rect x="482" y="350" width="60" height="322" rx="28" fill="url(#st)"/><circle cx="512" cy="300" r="136" fill="url(#red)"/><ellipse cx="462" cy="238" rx="44" ry="28" fill="#fff" opacity=".75" transform="rotate(-32 462 238)"/></svg>
